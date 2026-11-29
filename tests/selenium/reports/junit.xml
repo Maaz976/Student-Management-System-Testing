@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="3" failures="0" errors="0" time="13.179">
+  <testsuite name="Student Management System - Selenium Tests" errors="0" failures="0" skipped="0" timestamp="2026-11-29T16:39:32" time="13.016" tests="3">
+    <testcase classname="Student Management System - Selenium Tests TC-S01: Valid administrator login" name="Student Management System - Selenium Tests TC-S01: Valid administrator login" time="4.388">
+    </testcase>
+    <testcase classname="Student Management System - Selenium Tests TC-S02: Invalid administrator login" name="Student Management System - Selenium Tests TC-S02: Invalid administrator login" time="4.068">
+    </testcase>
+    <testcase classname="Student Management System - Selenium Tests TC-S03: Create a student and verify the students table" name="Student Management System - Selenium Tests TC-S03: Create a student and verify the students table" time="4.24">
+    </testcase>
+  </testsuite>
+</testsuites>

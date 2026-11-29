@@ -1,0 +1,34 @@
+{
+  "GET Health Endpoint" : {
+    "transaction" : "GET Health Endpoint",
+    "sampleCount" : 403049,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 0.6723003902751195,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 27.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 2.0,
+    "throughput" : 6728.473172848987,
+    "receivedKBytesPerSec" : 2280.0587802525374,
+    "sentKBytesPerSec" : 860.7714703547043
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 403049,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 0.6723003902751195,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 27.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 2.0,
+    "throughput" : 6728.473172848987,
+    "receivedKBytesPerSec" : 2280.0587802525374,
+    "sentKBytesPerSec" : 860.7714703547043
+  }
+}
